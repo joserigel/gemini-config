@@ -1,0 +1,39 @@
+# Secrets and API keys (MCP configs often contain tokens/env vars)
+mcp_config.json
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+
+# Machine-specific / local runtime settings
+config.json
+*.local.json
+settings.local.json
+
+# Caches, logs, and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+__pycache__/
+*.pyc
+node_modules/
+.cache/
+logs/
+tmp/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders (optional)
+.vscode/
+.idea/
+
+# Projects
+projects/
+.migrated
